@@ -1,8 +1,8 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [欢迎来到上海大学](https://github.com/onevcat/Kingfisher/wiki)
+    * [立志篇](https://github.com/irorange27/FreshmanSurviveManual/wiki/%E7%AB%8B%E5%BF%97%E7%AF%87)
+    * [ ](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
 ## Migration Guide
